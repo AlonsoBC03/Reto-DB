@@ -1,0 +1,63 @@
+
+Que quiero: 
+Que onda gemini, oye quiero que me ayudes a crear algo para un proyecto, quiero que me generes una aplicación web funcional, que sirva para administrar planes de pagos referentes al spotify, te explico que es lo que yoo quiero que haga, básicamente, 
+Como funcionara: 
+quiero que sea una aplicacion en la que tenga una lista de integrantes de  un plan familiar de spotify, en cada grupo, hay un maxico de 6 personas, a cada persona se le cobran 60 pesos mensuales, se cobran dentro de un determinado dia, y justo despues de 5 dias del cobro de cada plan, se cobran 5 pesos extra hasta que se realice el pago exitosamente, toma en cuenta que si no hay pago el cobro del extra se sigue cobrando incluso deba 2-3 meses mas etc... hasta que se realice el pago, cada persona puede abonar tambien meses extra, o meses parciales, por ejemplo que nomas paguen 30 pesos del mes, o por ejemplo pagan 100 pesos y debian solo un mes, entonces se abonan los 40 pesos para el siguiente mes
+Requerimientos (no puede faltar ninguno):
+
+1. Requerimientos tecnológicos
+La aplicación deberá desarrollarse utilizando:
+HTML5 y CSS3.
+Bootstrap 5.
+PHP.
+JavaScript.
+MySQL o MariaDB.
+Servidor web Apache.
+2. Requerimientos funcionales
+La aplicación deberá permitir:
+Crear nuevos registros.
+Consultar y visualizar registros existentes.
+Actualizar la información almacenada.
+Eliminar registros mediante una confirmación.
+Realizar búsquedas de información.
+Filtrar registros mediante diferentes criterios.
+Visualizar los resultados mediante paginación.
+Capturar información mediante un formulario de al menos ocho campos, sin considerar la llave primaria autogenerada.
+Validar la información ingresada en los formularios.
+Mostrar mensajes de éxito, error y advertencia.
+Visualizar los resultados de al menos una consulta SQL que utilice JOIN.
+3. Requerimientos de la base de datos
+La base de datos deberá diseñarse de acuerdo con la temática seleccionada y cumplir con las siguientes características:
+Contener al menos una entidad fuerte y una entidad débil.
+Establecer una relación identificadora entre ambas entidades.
+Contener al menos 100 registros en la entidad fuerte.
+Contener al menos 50 registros en la entidad débil.
+Definir correctamente las llaves primarias y foráneas.
+Garantizar la integridad referencial.
+Utilizar tipos de datos adecuados para cada atributo.
+Contener información ficticia, variada y coherente con la temática seleccionada.
+Los resultados de la consulta JOIN deberán visualizarse directamente desde la aplicación web y no únicamente desde el gestor de bases de datos.4. Requerimientos de diseño e interfaz
+La aplicación deberá contar con una identidad visual relacionada con la temática seleccionada y cumplir con las siguientes características:
+Diseño responsivo para computadoras, tabletas y teléfonos inteligentes.
+Barra de navegación.
+Formularios y tablas diseñados con Bootstrap.
+Iconografía representativa de las operaciones.
+Ventanas de confirmación.
+Interfaz intuitiva, consistente y legible.
+Temas visuales
+Deberás implementar un selector que permita cambiar entre al menos dos paletas de colores:
+Tema claro principal.
+Tema oscuro.
+El cambio de tema deberá aplicarse a toda la interfaz y conservarse durante la navegación.Idiomas
+La aplicación deberá funcionar completamente en dos idiomas:
+Español.
+Inglés.
+Deberá contar con un selector de idioma que permita traducir los menús, botones, formularios, encabezados, etiquetas, mensajes y notificaciones, sin necesidad de modificar el código fuente.
+El idioma seleccionado deberá conservarse durante la navegación.
+
+Requerimientos Especificos para el uso de la aplicación : 
+Habra 2 tipos de usuario, el mio como administrador y el de usuario, el administrador, tendra la oportunidad de crear nuevos grupos, añadir o quitar mientras, ver quien pago y quien falta de pagar, a parte indicar quien si ya pago y quien falta de pagar,y ver todos los grupos creados, el usuario, únicamente podrá ver los grupos que hay, pero no podrá ver los integrandes ni poder entrar al que quiera, es el administrador el que le dará permiso a entrar al grupo.
+
+Tu rol como IA: Lo que haras será darme el código fuente de la aplicación html, darme los pasos para subirla en el localhost, a parte, me daras los promts para crear la base de datos e insersiones y como hacerlas, a parte de ayudarme a diseñar la aplicación conforme la marcha 
+
+Diseño de la aplicación: Modo claro : En el modo claro, los colores serán con tonos verdes pistache y blanco, similares a las capturas de pantalla de los grupos, 
