@@ -2,7 +2,7 @@
 Que quiero: 
 Que onda gemini, oye quiero que me ayudes a crear algo para un proyecto, quiero que me generes una aplicación web funcional, que sirva para administrar planes de pagos referentes al spotify, te explico que es lo que yoo quiero que haga, básicamente, 
 Como funcionara: 
-quiero que sea una aplicacion en la que tenga una lista de integrantes de  un plan familiar de spotify, en cada grupo, hay un maxico de 6 personas, a cada persona se le cobran 60 pesos mensuales, se cobran dentro de un determinado dia, y justo despues de 5 dias del cobro de cada plan, se cobran 5 pesos extra hasta que se realice el pago exitosamente, toma en cuenta que si no hay pago el cobro del extra se sigue cobrando incluso deba 2-3 meses mas etc... hasta que se realice el pago, cada persona puede abonar tambien meses extra, o meses parciales, por ejemplo que nomas paguen 30 pesos del mes, o por ejemplo pagan 100 pesos y debian solo un mes, entonces se abonan los 40 pesos para el siguiente mes
+quiero que sea una aplicacion llamada SpotiAdmin en la que tenga una lista de integrantes de  un plan familiar de spotify, en cada grupo, hay un maxico de 6 personas, a cada persona se le cobran 60 pesos mensuales, se cobran dentro de un determinado dia, y justo despues de 5 dias del cobro de cada plan, se cobran 5 pesos extra hasta que se realice el pago exitosamente, toma en cuenta que si no hay pago el cobro del extra se sigue cobrando incluso deba 2-3 meses mas etc... hasta que se realice el pago, cada persona puede abonar tambien meses extra, o meses parciales, por ejemplo que nomas paguen 30 pesos del mes, o por ejemplo pagan 100 pesos y debian solo un mes, entonces se abonan los 40 pesos para el siguiente mes
 Requerimientos (no puede faltar ninguno):
 
 1. Requerimientos tecnológicos
@@ -11,7 +11,7 @@ HTML5 y CSS3.
 Bootstrap 5.
 PHP.
 JavaScript.
-MySQL o MariaDB.
+MySQL 
 Servidor web Apache.
 2. Requerimientos funcionales
 La aplicación deberá permitir:
@@ -56,8 +56,22 @@ Deberá contar con un selector de idioma que permita traducir los menús, botone
 El idioma seleccionado deberá conservarse durante la navegación.
 
 Requerimientos Especificos para el uso de la aplicación : 
-Habra 2 tipos de usuario, el mio como administrador y el de usuario, el administrador, tendra la oportunidad de crear nuevos grupos, añadir o quitar mientras, ver quien pago y quien falta de pagar, a parte indicar quien si ya pago y quien falta de pagar,y ver todos los grupos creados, el usuario, únicamente podrá ver los grupos que hay, pero no podrá ver los integrandes ni poder entrar al que quiera, es el administrador el que le dará permiso a entrar al grupo.
+Habra 2 tipos de usuario, el mio como administrador y el de usuario, el administrador, tendra la oportunidad de crear nuevos grupos, añadir o quitar mientras, ver quien pago y quien falta de pagar, a parte indicar quien si ya pago y quien falta de pagar,y ver todos los grupos creados, el usuario, únicamente podrá ver los grupos que hay, pero no podrá ver los integrandes ni poder entrar al que quiera sin una autorización previa, es el administrador el que le dará permiso a entrar al grupo. En cada tabla de grupo, también se usara el id y nombre de quien esta administrando ese grupo,
+
+
+Diseño de la aplicación: Modo claro : En el modo claro, los colores serán con tonos verdes pistache y blanco, similares a las capturas de pantalla de los grupos, en el modo oscuro, usaras un tono de verde oscuro y cambiaras las letras a blanco, asi como en la imagen que te mande que se ve la interfaz, a parte de que deberas de agregar una tabla donde se mostraran los que aun deben, y un calendario (opcional).
+
+ Calidad y seguridad
+Deberás verificar que la aplicación:
+Valide la información tanto en el cliente como en el servidor.
+Prevenga la inyección SQL.
+Proteja la información mostrada frente a ataques XSS.
+Proteja las operaciones de modificación contra ataques CSRF.
+Mantenga las credenciales de conexión fuera de los archivos públicos.
+Presente código organizado, legible y funcional.
 
 Tu rol como IA: Lo que haras será darme el código fuente de la aplicación html, darme los pasos para subirla en el localhost, a parte, me daras los promts para crear la base de datos e insersiones y como hacerlas, a parte de ayudarme a diseñar la aplicación conforme la marcha 
 
-Diseño de la aplicación: Modo claro : En el modo claro, los colores serán con tonos verdes pistache y blanco, similares a las capturas de pantalla de los grupos, 
+A todo esto, quiero que me des los promts para la creación de tablas de la base de datos, las tablas, y las insersiones en base a las capturas que te mande de cada grupo, integrante y todo lo que se pidió anteriormente, asi como los pasos secuenciales para ir creando todo junto con los archivos 
+
+ 
