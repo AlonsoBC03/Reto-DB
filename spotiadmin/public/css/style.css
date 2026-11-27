@@ -1,0 +1,81 @@
+:root {
+    --bg-body: #f4faf3;
+    --bg-card: #ffffff;
+    --bg-navbar: #a8d5a2;
+    --text-main: #1b3a1a;
+    --text-muted: #527350;
+    --border-color: #d2ebd0;
+    --accent: #3d8b40;
+    --accent-hover: #2e6e31;
+    --table-head: #e2f3df;
+}
+
+[data-theme="dark"] {
+    --bg-body: #0b1d12;
+    --bg-card: #122b1c;
+    --bg-navbar: #0f2417;
+    --text-main: #ffffff;
+    --text-muted: #b7d8c2;
+    --border-color: #214a32;
+    --accent: #2ea043;
+    --accent-hover: #3fb950;
+    --table-head: #193b27;
+}
+
+body {
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    transition: background-color 0.25s, color 0.25s;
+}
+
+.navbar-custom {
+    background-color: var(--bg-navbar) !important;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: var(--text-main) !important;
+    font-weight: 600;
+}
+
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    border-radius: 12px;
+}
+
+.table {
+    color: var(--text-main);
+}
+
+.table thead th {
+    background-color: var(--table-head);
+    color: var(--text-main);
+    border-color: var(--border-color);
+}
+
+.table td, .table th {
+    border-color: var(--border-color);
+    vertical-align: middle;
+}
+
+.btn-spoti {
+    background-color: var(--accent);
+    color: #fff;
+    border: none;
+}
+
+.btn-spoti:hover {
+    background-color: var(--accent-hover);
+    color: #fff;
+}
+
+[data-theme="dark"] .form-control,
+[data-theme="dark"] .form-select,
+[data-theme="dark"] .modal-content {
+    background-color: #163322;
+    color: #ffffff;
+    border-color: #2b5c3f;
+}
